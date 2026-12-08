@@ -1,0 +1,55 @@
+{
+  "baseline": {
+    "name": "Baseline (amount only)",
+    "pr_auc": 0.20627456482230397,
+    "precision@50": 0.6,
+    "recall@50": 0.08645533141210375,
+    "precision@100": 0.46,
+    "recall@100": 0.13256484149855907,
+    "precision@200": 0.35,
+    "recall@200": 0.2017291066282421,
+    "precision@500": 0.22,
+    "recall@500": 0.3170028818443804,
+    "precision@1000": 0.162,
+    "recall@1000": 0.4668587896253602
+  },
+  "ato_lr": {
+    "name": "ATO LogReg",
+    "pr_auc": 0.9973525631044023,
+    "precision@50": 1.0,
+    "recall@50": 0.1440922190201729,
+    "precision@100": 1.0,
+    "recall@100": 0.2881844380403458,
+    "precision@200": 0.995,
+    "recall@200": 0.5734870317002881,
+    "precision@500": 0.694,
+    "recall@500": 1.0,
+    "precision@1000": 0.347,
+    "recall@1000": 1.0
+  },
+  "lift": {
+    "pr_auc_lift": 4.847827389644139,
+    "precision@50_lift": 1.6666666666666667,
+    "precision@100_lift": 2.1739130434782608,
+    "precision@200_lift": 2.857142857142857,
+    "precision@500_lift": 3.1545454545454543,
+    "precision@1000_lift": 2.141975308641975
+  },
+  "n_test": 12000,
+  "n_test_ato": 347,
+  "ato_rate_test": 0.028916666666666667,
+  "ato_lgbm": {
+    "name": "ATO LightGBM",
+    "pr_auc": 0.9999834851324905,
+    "precision@50": 1.0,
+    "recall@50": 0.1440922190201729,
+    "precision@100": 1.0,
+    "recall@100": 0.2881844380403458,
+    "precision@200": 1.0,
+    "recall@200": 0.5763688760806917,
+    "precision@500": 0.694,
+    "recall@500": 1.0,
+    "precision@1000": 0.347,
+    "recall@1000": 1.0
+  }
+}

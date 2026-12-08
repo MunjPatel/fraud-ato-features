@@ -1,0 +1,45 @@
+{
+  "project_id": "04_fraud_ato_features",
+  "title": "ATO Feature Lab: Device/IP Consistency Signals",
+  "domain": "fraud-science",
+  "topic": "Account Takeover Detection",
+  "tags": ["ATO", "feature-engineering", "device-fingerprinting", "geo-velocity", "ip-habitualness", "LightGBM", "rare-events"],
+  "description": "Synthetic login + payment event lab that engineers Stripe Radar–style ATO features (IP habitualness, geo velocity, new-device × high-value combo, clock-skew anomaly) and measures precision@k / PR-AUC lift over an amount-only baseline.",
+  "skills_demonstrated": [
+    "Synthetic data generation with realistic fraud patterns",
+    "Look-back only feature engineering (no data leakage)",
+    "Rare-event evaluation: PR-AUC, Precision@k, Lift",
+    "LightGBM with class imbalance handling",
+    "Time-aware train/test splitting",
+    "Streamlit interactive dashboard"
+  ],
+  "models": ["LogisticRegression (baseline)", "LogisticRegression (ATO features)", "LightGBM (ATO features)"],
+  "features": [
+    "ip_habitualness",
+    "geo_velocity_kmh",
+    "new_device_highval",
+    "clock_skew_zscore",
+    "device_seen_count",
+    "amount_p95_flag"
+  ],
+  "metrics": ["PR-AUC", "Precision@k", "Recall@k", "Lift"],
+  "data": {
+    "type": "synthetic",
+    "n_users": 2000,
+    "events_per_user": 30,
+    "total_events": 60000,
+    "ato_rate": 0.03,
+    "seed": 42
+  },
+  "paths": {
+    "src": "src/",
+    "tests": "tests/",
+    "scripts": "scripts/run_mvp.py",
+    "app": "app/streamlit_app.py",
+    "outputs": "outputs/",
+    "data_cache": "data/cache/"
+  },
+  "python_venv": "../.venv/Scripts/python.exe",
+  "created": "2026-12-05",
+  "version": "1.0.0"
+}
